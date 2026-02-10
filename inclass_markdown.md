@@ -2,3 +2,19 @@
 ## Uses for script heading
 
 This is where the content for the script will go. *parameters* will done as italics, and do not do things will be **bold**. 
+
+## Ordererd Lists 
+1. These are automatically numbered
+    1. Indented retarts count
+1. Indent 
+    1. Indented
+
+## Unordered List
+*  -  + 
+- This is my unordered list
+    - This is indented
+- This is also part of a list
+
+## Backtick " ` " makes it in a block
+
+`Write-Host "Hello World"`
