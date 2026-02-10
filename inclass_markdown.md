@@ -20,7 +20,7 @@ This is where the content for the script will go. *parameters* will done as ital
 `Write-Host "Hello World"`
 
 ## Adding Links
-[Link to Google](https://www.google.ca)
+[Link to Google](www.google.ca)
 
 ## Tables
 
@@ -28,7 +28,6 @@ This is where the content for the script will go. *parameters* will done as ital
 |:-----------|:-------|---------:|
 |Sofa set    | $299   | 67       |
 |Table       | $99    | 169      |
-
 ## Task List
 
 - [ ] This is an incomplete task :green [item]
